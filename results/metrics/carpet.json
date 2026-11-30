@@ -1,0 +1,18 @@
+{
+  "category": "carpet",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 28,
+  "n_anomaly": 89,
+  "image_auroc": 0.9887640449438202,
+  "image_aupr": 0.9967549659799881,
+  "score_normal_mean": 2.0391607327120647,
+  "score_anomaly_mean": 3.2904826282115467,
+  "coreset_ratio": 0.01,
+  "threshold": 2.130792057514191,
+  "recall_at_thr": 0.9887640449438202,
+  "fpr_at_thr": 0.2857142857142857,
+  "thr_zero_fp": 2.4616055488586426,
+  "recall_at_zero_fp": 0.9325842696629213,
+  "pixel_auroc": 0.9903597534477603
+}

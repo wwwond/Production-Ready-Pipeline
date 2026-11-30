@@ -1,0 +1,17 @@
+{
+  "category": "carpet",
+  "model": "autoencoder",
+  "image_size": 256,
+  "n_normal": 28,
+  "n_anomaly": 89,
+  "image_auroc": 0.3234349919743178,
+  "image_aupr": 0.6711832109643087,
+  "score_normal_mean": 0.054483561643532345,
+  "score_anomaly_mean": 0.045855773445428086,
+  "score_reduction": "max",
+  "input_normalize": false,
+  "threshold": null,
+  "thr_zero_fp": 0.07942432910203934,
+  "recall_at_zero_fp": 0.011235955056179775,
+  "pixel_auroc": 0.6914263223005395
+}

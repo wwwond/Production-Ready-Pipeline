@@ -1,0 +1,18 @@
+{
+  "category": "tile",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 33,
+  "n_anomaly": 84,
+  "image_auroc": 1.0,
+  "image_aupr": 0.9999999999999998,
+  "score_normal_mean": 2.379260388287631,
+  "score_anomaly_mean": 3.4775328153655645,
+  "coreset_ratio": 0.01,
+  "threshold": 2.8164007663726807,
+  "recall_at_thr": 0.9166666666666666,
+  "fpr_at_thr": 0.0,
+  "thr_zero_fp": 2.6284797191619873,
+  "recall_at_zero_fp": 1.0,
+  "pixel_auroc": 0.9584218098361619
+}

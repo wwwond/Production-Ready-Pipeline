@@ -1,0 +1,18 @@
+{
+  "category": "leather",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 32,
+  "n_anomaly": 92,
+  "image_auroc": 1.0,
+  "image_aupr": 1.0000000000000002,
+  "score_normal_mean": 1.8591998554766178,
+  "score_anomaly_mean": 3.758568823337555,
+  "coreset_ratio": 0.01,
+  "threshold": 1.956361241340637,
+  "recall_at_thr": 1.0,
+  "fpr_at_thr": 0.09375,
+  "thr_zero_fp": 2.052462100982666,
+  "recall_at_zero_fp": 1.0,
+  "pixel_auroc": 0.9930970537451994
+}

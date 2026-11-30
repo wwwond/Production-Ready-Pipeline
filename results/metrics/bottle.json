@@ -1,0 +1,18 @@
+{
+  "category": "bottle",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 20,
+  "n_anomaly": 63,
+  "image_auroc": 1.0,
+  "image_aupr": 0.9999999999999998,
+  "score_normal_mean": 1.9064867675304413,
+  "score_anomaly_mean": 3.8852394876025973,
+  "coreset_ratio": 0.01,
+  "threshold": 2.301317167282105,
+  "recall_at_thr": 1.0,
+  "fpr_at_thr": 0.0,
+  "thr_zero_fp": 2.176150321960449,
+  "recall_at_zero_fp": 1.0,
+  "pixel_auroc": 0.9861157287072547
+}

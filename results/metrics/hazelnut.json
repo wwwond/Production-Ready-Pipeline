@@ -1,0 +1,18 @@
+{
+  "category": "hazelnut",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 40,
+  "n_anomaly": 70,
+  "image_auroc": 1.0,
+  "image_aupr": 0.9999999999999998,
+  "score_normal_mean": 2.8198167026042937,
+  "score_anomaly_mean": 4.000155646460397,
+  "coreset_ratio": 0.01,
+  "threshold": 3.18463586807251,
+  "recall_at_thr": 0.9857142857142858,
+  "fpr_at_thr": 0.0,
+  "thr_zero_fp": 3.1037871837615967,
+  "recall_at_zero_fp": 1.0,
+  "pixel_auroc": 0.9869019947904263
+}

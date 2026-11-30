@@ -1,0 +1,18 @@
+{
+  "category": "zipper",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 32,
+  "n_anomaly": 119,
+  "image_auroc": 0.9750525210084033,
+  "image_aupr": 0.9917873267896773,
+  "score_normal_mean": 1.7194713167846203,
+  "score_anomaly_mean": 2.9598701420952294,
+  "coreset_ratio": 0.01,
+  "threshold": 1.927828198671341,
+  "recall_at_thr": 0.9915966386554622,
+  "fpr_at_thr": 0.09375,
+  "thr_zero_fp": 2.802661657333374,
+  "recall_at_zero_fp": 0.5462184873949579,
+  "pixel_auroc": 0.9863352375996424
+}

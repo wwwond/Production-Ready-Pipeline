@@ -1,0 +1,18 @@
+{
+  "category": "metal_nut",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 22,
+  "n_anomaly": 93,
+  "image_auroc": 0.9965786901270772,
+  "image_aupr": 0.9992059314217149,
+  "score_normal_mean": 2.678106275471774,
+  "score_anomaly_mean": 3.6653635758225636,
+  "coreset_ratio": 0.01,
+  "threshold": 2.9402377581596375,
+  "recall_at_thr": 0.956989247311828,
+  "fpr_at_thr": 0.0,
+  "thr_zero_fp": 2.9384303092956543,
+  "recall_at_zero_fp": 0.956989247311828,
+  "pixel_auroc": 0.9842792090203009
+}

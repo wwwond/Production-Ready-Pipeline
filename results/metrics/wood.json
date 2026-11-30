@@ -1,0 +1,18 @@
+{
+  "category": "wood",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 19,
+  "n_anomaly": 60,
+  "image_auroc": 0.9859649122807017,
+  "image_aupr": 0.9958198391055847,
+  "score_normal_mean": 2.364134512449566,
+  "score_anomaly_mean": 3.6902306119600934,
+  "coreset_ratio": 0.01,
+  "threshold": 2.690668458938598,
+  "recall_at_thr": 0.9666666666666667,
+  "fpr_at_thr": 0.15789473684210525,
+  "thr_zero_fp": 3.0235342979431152,
+  "recall_at_zero_fp": 0.9166666666666666,
+  "pixel_auroc": 0.9422551707637072
+}
