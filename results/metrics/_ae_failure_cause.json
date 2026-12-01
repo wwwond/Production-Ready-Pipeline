@@ -1,0 +1,27 @@
+{
+  "carpet": {
+    "n_normal": 28,
+    "n_anomaly": 89,
+    "inside_vs_outside": {
+      "mean_inside": 0.0015712905416181415,
+      "mean_outside": 0.0010500573389640266,
+      "n_inside_greater": 72,
+      "n_total": 89
+    },
+    "area_vs_error": {
+      "spearman": 0.33743903166894657,
+      "p": 0.001221571400575962
+    },
+    "texture_vs_error": {
+      "spearman_all": 0.6208095430772227,
+      "spearman_normal": 0.4696223316912972,
+      "texture_normal_mean": 0.1624127807361739,
+      "texture_anomaly_mean": 0.15901512292663703
+    },
+    "controlled": {
+      "r2_normal": 0.1589954530750426,
+      "auroc_raw": 0.34109149277688605,
+      "auroc_residual": 0.5365168539325843
+    }
+  }
+}
