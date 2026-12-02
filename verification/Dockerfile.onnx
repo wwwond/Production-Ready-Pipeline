@@ -1,0 +1,47 @@
+# PatchCore ONNX 변환·측정 전용 환경
+# ------------------------------------
+# Windows 앱 제어 정책이 onnx / ml_dtypes 의 네이티브 확장 DLL을 차단해
+# 호스트에서 변환이 불가능하므로 리눅스 컨테이너에서 수행한다.
+#
+# PyTorch와 ONNX Runtime을 같은 컨테이너에서 비교하므로 지연 측정이 공정하다.
+# 다만 Windows에서 실행할 경우 WSL2 가상화를 거치므로, 지연의 '절대값'은
+# "Docker/WSL2 기준"임을 명시해야 한다. 두 백엔드의 '비'는 유효하다.
+#
+# 빌드 (data/ 가 context에 들어가지 않도록 verification 을 context로 지정):
+#     docker build -t prp-onnx -f verification/Dockerfile.onnx verification
+#
+# 실행 (프로젝트 루트에서):
+#     docker run --rm -v "%cd%":/app prp-onnx \
+#         python verification/onnx_benchmark.py --category carpet --threads 4
+
+FROM python:3.10-slim
+
+# python:3.10-slim 의 기본 pip 는 패키지명 정규화 버그가 있어
+# typing_extensions 휠을 버리고 소스 빌드를 시도한다. 먼저 올린다.
+RUN pip install --no-cache-dir --upgrade pip setuptools wheel
+
+# 호스트와 같은 조합: torch 2.12.0 / torchvision 0.27.0 (CPU 전용 휠)
+# --index-url 만 쓰면 PyPI 가 대체되어 순수 파이썬 의존성을 못 찾는다.
+# PyPI 를 extra 로 함께 열어 두되, '+cpu' 로컬 버전이 더 높게 비교되므로
+# torch 는 CPU 휠이 선택된다.
+RUN pip install --no-cache-dir \
+        torch==2.12.0 torchvision==0.27.0 \
+        --index-url https://download.pytorch.org/whl/cpu \
+        --extra-index-url https://pypi.org/simple
+
+RUN pip install --no-cache-dir \
+        onnx onnxruntime onnxscript \
+        numpy scikit-learn scipy pillow pyyaml loguru
+
+# CPU 휠이 실제로 설치됐는지 빌드 시점에 확인한다
+RUN python -c "import torch, torchvision, onnx, onnxruntime; \
+print('torch', torch.__version__); \
+print('torchvision', torchvision.__version__); \
+print('onnx', onnx.__version__); \
+print('onnxruntime', onnxruntime.__version__); \
+assert '+cpu' in torch.__version__, 'CPU 휠이 아닙니다'"
+
+WORKDIR /app
+ENV PYTHONPATH=/app
+
+CMD ["python", "verification/onnx_benchmark.py", "--category", "carpet", "--threads", "4"]
