@@ -1,0 +1,18 @@
+{
+  "category": "transistor",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 60,
+  "n_anomaly": 40,
+  "image_auroc": 0.99625,
+  "image_aupr": 0.9950105701036553,
+  "score_normal_mean": 2.6211003065109253,
+  "score_anomaly_mean": 3.4749327421188356,
+  "coreset_ratio": 0.01,
+  "threshold": 2.9671678352355944,
+  "recall_at_thr": 0.975,
+  "fpr_at_thr": 0.016666666666666666,
+  "thr_zero_fp": 3.078328847885132,
+  "recall_at_zero_fp": 0.925,
+  "pixel_auroc": 0.9596346574331448
+}

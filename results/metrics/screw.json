@@ -1,0 +1,18 @@
+{
+  "category": "screw",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 41,
+  "n_anomaly": 119,
+  "image_auroc": 0.9270342283254766,
+  "image_aupr": 0.9696019930130332,
+  "score_normal_mean": 2.1783393010860537,
+  "score_anomaly_mean": 2.575725573451579,
+  "coreset_ratio": 0.01,
+  "threshold": 2.4040612792968745,
+  "recall_at_thr": 0.6974789915966386,
+  "fpr_at_thr": 0.0975609756097561,
+  "thr_zero_fp": 2.658193826675415,
+  "recall_at_zero_fp": 0.29411764705882354,
+  "pixel_auroc": 0.9760071734347658
+}

@@ -1,0 +1,18 @@
+{
+  "category": "grid",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 21,
+  "n_anomaly": 57,
+  "image_auroc": 0.9741019214703424,
+  "image_aupr": 0.9915201968583742,
+  "score_normal_mean": 2.2111986251104447,
+  "score_anomaly_mean": 3.0459425783993903,
+  "coreset_ratio": 0.01,
+  "threshold": 2.552339587211609,
+  "recall_at_thr": 0.8596491228070176,
+  "fpr_at_thr": 0.047619047619047616,
+  "thr_zero_fp": 2.6857826709747314,
+  "recall_at_zero_fp": 0.8421052631578947,
+  "pixel_auroc": 0.9748218375641304
+}

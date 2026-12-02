@@ -1,0 +1,842 @@
+{
+  "bottle": [
+    {
+      "percentile": 90.0,
+      "threshold": 1.9741079807281494,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.25,
+      "recall": 1.0,
+      "rank_position": 36.0,
+      "n_holdout": 41
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 2.062868118286133,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.15,
+      "recall": 1.0,
+      "rank_position": 38.0,
+      "n_holdout": 41
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.0633912086486816,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.15,
+      "recall": 1.0,
+      "rank_position": 39.0,
+      "n_holdout": 41
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.301317167282105,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.0,
+      "recall": 1.0,
+      "rank_position": 39.6,
+      "n_holdout": 41
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.380625820159911,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.0,
+      "recall": 1.0,
+      "rank_position": 39.8,
+      "n_holdout": 41
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.4599344730377197,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.0,
+      "recall": 1.0,
+      "rank_position": 40.0,
+      "n_holdout": 41
+    }
+  ],
+  "cable": [
+    {
+      "percentile": 90.0,
+      "threshold": 3.0788244247436523,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.1724137931034483,
+      "recall": 1.0,
+      "rank_position": 38.7,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 3.0968156337738035,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.1206896551724138,
+      "recall": 0.9891304347826086,
+      "rank_position": 40.85,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 3.113635838031769,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.10344827586206896,
+      "recall": 0.9782608695652174,
+      "rank_position": 41.925,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 3.1314396333694456,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.10344827586206896,
+      "recall": 0.9782608695652174,
+      "rank_position": 42.57,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 3.1376551127433774,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.10344827586206896,
+      "recall": 0.9782608695652174,
+      "rank_position": 42.785,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 3.1438705921173096,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.08620689655172414,
+      "recall": 0.9782608695652174,
+      "rank_position": 43.0,
+      "n_holdout": 44
+    }
+  ],
+  "capsule": [
+    {
+      "percentile": 90.0,
+      "threshold": 1.8259489059448242,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.17391304347826086,
+      "recall": 0.981651376146789,
+      "rank_position": 37.800000000000004,
+      "n_holdout": 43
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 1.9349223136901854,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.0,
+      "recall": 0.9174311926605505,
+      "rank_position": 39.9,
+      "n_holdout": 43
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.0308622062206263,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.0,
+      "recall": 0.8807339449541285,
+      "rank_position": 40.949999999999996,
+      "n_holdout": 43
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.1537074375152585,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.0,
+      "recall": 0.7889908256880734,
+      "rank_position": 41.58,
+      "n_holdout": 43
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.196569766998291,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.0,
+      "recall": 0.7614678899082569,
+      "rank_position": 41.79,
+      "n_holdout": 43
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.2394320964813232,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.0,
+      "recall": 0.6972477064220184,
+      "rank_position": 42.0,
+      "n_holdout": 43
+    }
+  ],
+  "carpet": [
+    {
+      "percentile": 90.0,
+      "threshold": 1.9870203733444214,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.5357142857142857,
+      "recall": 0.9887640449438202,
+      "rank_position": 49.5,
+      "n_holdout": 56
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 1.9999120235443115,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.4642857142857143,
+      "recall": 0.9887640449438202,
+      "rank_position": 52.25,
+      "n_holdout": 56
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.0174135267734528,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.4642857142857143,
+      "recall": 0.9887640449438202,
+      "rank_position": 53.625,
+      "n_holdout": 56
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.130792057514191,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.2857142857142857,
+      "recall": 0.9887640449438202,
+      "rank_position": 54.45,
+      "n_holdout": 56
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.1947558701038363,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.21428571428571427,
+      "recall": 0.9887640449438202,
+      "rank_position": 54.725,
+      "n_holdout": 56
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.2587196826934814,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.14285714285714285,
+      "recall": 0.9775280898876404,
+      "rank_position": 55.0,
+      "n_holdout": 56
+    }
+  ],
+  "grid": [
+    {
+      "percentile": 90.0,
+      "threshold": 2.352259063720703,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.09523809523809523,
+      "recall": 0.9473684210526315,
+      "rank_position": 45.9,
+      "n_holdout": 52
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 2.4713138103485104,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.047619047619047616,
+      "recall": 0.8947368421052632,
+      "rank_position": 48.449999999999996,
+      "n_holdout": 52
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.522897356748581,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.047619047619047616,
+      "recall": 0.8771929824561403,
+      "rank_position": 49.725,
+      "n_holdout": 52
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.552339587211609,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.047619047619047616,
+      "recall": 0.8596491228070176,
+      "rank_position": 50.49,
+      "n_holdout": 52
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.5674284863471986,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.047619047619047616,
+      "recall": 0.8596491228070176,
+      "rank_position": 50.745,
+      "n_holdout": 52
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.582517385482788,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.047619047619047616,
+      "recall": 0.8596491228070176,
+      "rank_position": 51.0,
+      "n_holdout": 52
+    }
+  ],
+  "hazelnut": [
+    {
+      "percentile": 90.0,
+      "threshold": 3.032485270500183,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.025,
+      "recall": 1.0,
+      "rank_position": 69.3,
+      "n_holdout": 78
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 3.0990563869476317,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.025,
+      "recall": 1.0,
+      "rank_position": 73.14999999999999,
+      "n_holdout": 78
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 3.131598049402237,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.0,
+      "recall": 1.0,
+      "rank_position": 75.075,
+      "n_holdout": 78
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 3.18463586807251,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.0,
+      "recall": 0.9857142857142858,
+      "rank_position": 76.23,
+      "n_holdout": 78
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 3.2153539609909054,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.0,
+      "recall": 0.9857142857142858,
+      "rank_position": 76.615,
+      "n_holdout": 78
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 3.2460720539093018,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.0,
+      "recall": 0.9857142857142858,
+      "rank_position": 77.0,
+      "n_holdout": 78
+    }
+  ],
+  "leather": [
+    {
+      "percentile": 90.0,
+      "threshold": 1.8123073816299438,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.71875,
+      "recall": 1.0,
+      "rank_position": 43.2,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 1.8568525075912474,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.5,
+      "recall": 1.0,
+      "rank_position": 45.599999999999994,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 1.917533755302429,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.1875,
+      "recall": 1.0,
+      "rank_position": 46.8,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 1.956361241340637,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.09375,
+      "recall": 1.0,
+      "rank_position": 47.519999999999996,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 1.9692116117477416,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.09375,
+      "recall": 1.0,
+      "rank_position": 47.76,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 1.9820619821548462,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.09375,
+      "recall": 1.0,
+      "rank_position": 48.0,
+      "n_holdout": 49
+    }
+  ],
+  "metal_nut": [
+    {
+      "percentile": 90.0,
+      "threshold": 2.795436692237854,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.09090909090909091,
+      "recall": 0.989247311827957,
+      "rank_position": 38.7,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 2.903150737285614,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.045454545454545456,
+      "recall": 0.956989247311828,
+      "rank_position": 40.85,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.915656793117523,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.045454545454545456,
+      "recall": 0.956989247311828,
+      "rank_position": 41.925,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.9402377581596375,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.0,
+      "recall": 0.956989247311828,
+      "rank_position": 42.57,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.949439285993576,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.0,
+      "recall": 0.956989247311828,
+      "rank_position": 42.785,
+      "n_holdout": 44
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.9586408138275146,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.0,
+      "recall": 0.956989247311828,
+      "rank_position": 43.0,
+      "n_holdout": 44
+    }
+  ],
+  "pill": [
+    {
+      "percentile": 90.0,
+      "threshold": 2.516572427749634,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.07692307692307693,
+      "recall": 0.8652482269503546,
+      "rank_position": 46.800000000000004,
+      "n_holdout": 53
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 2.5636716365814207,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.038461538461538464,
+      "recall": 0.851063829787234,
+      "rank_position": 49.4,
+      "n_holdout": 53
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.590865087509155,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.038461538461538464,
+      "recall": 0.8368794326241135,
+      "rank_position": 50.699999999999996,
+      "n_holdout": 53
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.612699670791626,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.038461538461538464,
+      "recall": 0.7801418439716312,
+      "rank_position": 51.48,
+      "n_holdout": 53
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.6214317893981933,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.038461538461538464,
+      "recall": 0.7730496453900709,
+      "rank_position": 51.74,
+      "n_holdout": 53
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.6301639080047607,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.038461538461538464,
+      "recall": 0.7446808510638298,
+      "rank_position": 52.0,
+      "n_holdout": 53
+    }
+  ],
+  "screw": [
+    {
+      "percentile": 90.0,
+      "threshold": 2.288130044937134,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.14634146341463414,
+      "recall": 0.8235294117647058,
+      "rank_position": 56.7,
+      "n_holdout": 64
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 2.3040613770484923,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.0975609756097561,
+      "recall": 0.8067226890756303,
+      "rank_position": 59.849999999999994,
+      "n_holdout": 64
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.323560059070587,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.0975609756097561,
+      "recall": 0.773109243697479,
+      "rank_position": 61.425,
+      "n_holdout": 64
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.4040612792968745,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.0975609756097561,
+      "recall": 0.6974789915966386,
+      "rank_position": 62.37,
+      "n_holdout": 64
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.451325278282166,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.04878048780487805,
+      "recall": 0.5798319327731093,
+      "rank_position": 62.685,
+      "n_holdout": 64
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.498589277267456,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.024390243902439025,
+      "recall": 0.4957983193277311,
+      "rank_position": 63.0,
+      "n_holdout": 64
+    }
+  ],
+  "tile": [
+    {
+      "percentile": 90.0,
+      "threshold": 2.5847818851470947,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.06060606060606061,
+      "recall": 1.0,
+      "rank_position": 40.5,
+      "n_holdout": 46
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 2.6571250557899475,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.0,
+      "recall": 0.9880952380952381,
+      "rank_position": 42.75,
+      "n_holdout": 46
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.7906473875045776,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.0,
+      "recall": 0.9404761904761905,
+      "rank_position": 43.875,
+      "n_holdout": 46
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.8164007663726807,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.0,
+      "recall": 0.9166666666666666,
+      "rank_position": 44.55,
+      "n_holdout": 46
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.8193984031677246,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.0,
+      "recall": 0.9166666666666666,
+      "rank_position": 44.775,
+      "n_holdout": 46
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.8223960399627686,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.0,
+      "recall": 0.9166666666666666,
+      "rank_position": 45.0,
+      "n_holdout": 46
+    }
+  ],
+  "toothbrush": [
+    {
+      "percentile": 90.0,
+      "threshold": 2.4214056015014647,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.25,
+      "recall": 1.0,
+      "rank_position": 9.9,
+      "n_holdout": 12
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 2.4730577945709227,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.25,
+      "recall": 1.0,
+      "rank_position": 10.45,
+      "n_holdout": 12
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.5031925678253173,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.25,
+      "recall": 0.9666666666666667,
+      "rank_position": 10.725,
+      "n_holdout": 12
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.521273431777954,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.25,
+      "recall": 0.9666666666666667,
+      "rank_position": 10.89,
+      "n_holdout": 12
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.5273003864288333,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.25,
+      "recall": 0.9666666666666667,
+      "rank_position": 10.945,
+      "n_holdout": 12
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.533327341079712,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.25,
+      "recall": 0.9666666666666667,
+      "rank_position": 11.0,
+      "n_holdout": 12
+    }
+  ],
+  "transistor": [
+    {
+      "percentile": 90.0,
+      "threshold": 2.7072973966598513,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.2,
+      "recall": 1.0,
+      "rank_position": 36.9,
+      "n_holdout": 42
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 2.7492228627204893,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.18333333333333332,
+      "recall": 1.0,
+      "rank_position": 38.949999999999996,
+      "n_holdout": 42
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.7608611285686493,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.18333333333333332,
+      "recall": 1.0,
+      "rank_position": 39.975,
+      "n_holdout": 42
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.9671678352355944,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.016666666666666666,
+      "recall": 0.975,
+      "rank_position": 40.589999999999996,
+      "n_holdout": 42
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 3.0387605333328254,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.016666666666666666,
+      "recall": 0.95,
+      "rank_position": 40.795,
+      "n_holdout": 42
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 3.1103532314300537,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.0,
+      "recall": 0.875,
+      "rank_position": 41.0,
+      "n_holdout": 42
+    }
+  ],
+  "wood": [
+    {
+      "percentile": 90.0,
+      "threshold": 2.357575798034668,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.42105263157894735,
+      "recall": 1.0,
+      "rank_position": 43.2,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 2.4219438076019286,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.3157894736842105,
+      "recall": 0.9833333333333333,
+      "rank_position": 45.599999999999994,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 2.578898668289184,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.15789473684210525,
+      "recall": 0.9833333333333333,
+      "rank_position": 46.8,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 2.690668458938598,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.15789473684210525,
+      "recall": 0.9666666666666667,
+      "rank_position": 47.519999999999996,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 2.726136503219604,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.10526315789473684,
+      "recall": 0.9666666666666667,
+      "rank_position": 47.76,
+      "n_holdout": 49
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 2.7616045475006104,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.10526315789473684,
+      "recall": 0.95,
+      "rank_position": 48.0,
+      "n_holdout": 49
+    }
+  ],
+  "zipper": [
+    {
+      "percentile": 90.0,
+      "threshold": 1.81431040763855,
+      "target_fpr": 0.1,
+      "actual_fpr": 0.15625,
+      "recall": 0.9915966386554622,
+      "rank_position": 42.300000000000004,
+      "n_holdout": 48
+    },
+    {
+      "percentile": 95.0,
+      "threshold": 1.8579777777194977,
+      "target_fpr": 0.05,
+      "actual_fpr": 0.15625,
+      "recall": 0.9915966386554622,
+      "rank_position": 44.65,
+      "n_holdout": 48
+    },
+    {
+      "percentile": 97.5,
+      "threshold": 1.9039101094007491,
+      "target_fpr": 0.025,
+      "actual_fpr": 0.125,
+      "recall": 0.9915966386554622,
+      "rank_position": 45.824999999999996,
+      "n_holdout": 48
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 1.927828198671341,
+      "target_fpr": 0.01,
+      "actual_fpr": 0.09375,
+      "recall": 0.9915966386554622,
+      "rank_position": 46.53,
+      "n_holdout": 48
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 1.935010614991188,
+      "target_fpr": 0.005,
+      "actual_fpr": 0.09375,
+      "recall": 0.9915966386554622,
+      "rank_position": 46.765,
+      "n_holdout": 48
+    },
+    {
+      "percentile": 100.0,
+      "threshold": 1.9421930313110352,
+      "target_fpr": 0.0,
+      "actual_fpr": 0.09375,
+      "recall": 0.9915966386554622,
+      "rank_position": 47.0,
+      "n_holdout": 48
+    }
+  ]
+}

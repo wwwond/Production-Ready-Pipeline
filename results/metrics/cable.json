@@ -1,0 +1,18 @@
+{
+  "category": "cable",
+  "model": "patchcore",
+  "image_size": 256,
+  "n_normal": 58,
+  "n_anomaly": 92,
+  "image_auroc": 0.993815592203898,
+  "image_aupr": 0.9961533702243848,
+  "score_normal_mean": 2.950333673378517,
+  "score_anomaly_mean": 3.861020803451538,
+  "coreset_ratio": 0.01,
+  "threshold": 3.1314396333694456,
+  "recall_at_thr": 0.9782608695652174,
+  "fpr_at_thr": 0.10344827586206896,
+  "thr_zero_fp": 3.256119966506958,
+  "recall_at_zero_fp": 0.8804347826086957,
+  "pixel_auroc": 0.9856392462489125
+}

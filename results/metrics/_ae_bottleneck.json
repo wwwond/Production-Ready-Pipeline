@@ -1,0 +1,134 @@
+{
+  "carpet": {
+    "512": {
+      "max": {
+        "image_auroc": 0.47592295345104335,
+        "threshold": 0.14289523661136627,
+        "recall_at_thr": 0.011235955056179775,
+        "fpr_at_thr": 0.0,
+        "recall_at_zero_fp": 0.011235955056179775,
+        "score_normal_mean": 0.08318962915135282,
+        "score_anomaly_mean": 0.08211318658811323
+      },
+      "mean": {
+        "image_auroc": 0.3358747993579454,
+        "threshold": 0.0029092261102050543,
+        "recall_at_thr": 0.19101123595505617,
+        "fpr_at_thr": 0.42857142857142855,
+        "recall_at_zero_fp": 0.0,
+        "score_normal_mean": 0.0026867598977072965,
+        "score_anomaly_mean": 0.002392138327011483
+      },
+      "pixel_auroc": 0.5292473944011491,
+      "holdout_recon_mse": 0.002151063410565257,
+      "latent_dim": 512,
+      "bottleneck_dim": 131072,
+      "compression": 1.5,
+      "epochs": 100
+    },
+    "32": {
+      "max": {
+        "image_auroc": 0.5626003210272873,
+        "threshold": 0.138731449842453,
+        "recall_at_thr": 0.14606741573033707,
+        "fpr_at_thr": 0.03571428571428571,
+        "recall_at_zero_fp": 0.14606741573033707,
+        "score_normal_mean": 0.09829855577221938,
+        "score_anomaly_mean": 0.10829261418306425
+      },
+      "mean": {
+        "image_auroc": 0.39365971107544145,
+        "threshold": 0.0052987029775977135,
+        "recall_at_thr": 0.1348314606741573,
+        "fpr_at_thr": 0.25,
+        "recall_at_zero_fp": 0.0,
+        "score_normal_mean": 0.0046878229394289,
+        "score_anomaly_mean": 0.004401125079230144
+      },
+      "pixel_auroc": 0.580790579703799,
+      "holdout_recon_mse": 0.004054580349475145,
+      "latent_dim": 32,
+      "bottleneck_dim": 8192,
+      "compression": 24.0,
+      "epochs": 100
+    },
+    "2": {
+      "max": {
+        "image_auroc": 0.4727126805778491,
+        "threshold": 0.18186505138874054,
+        "recall_at_thr": 0.3258426966292135,
+        "fpr_at_thr": 0.35714285714285715,
+        "recall_at_zero_fp": 0.033707865168539325,
+        "score_normal_mean": 0.16950649954378605,
+        "score_anomaly_mean": 0.16622790752836827
+      },
+      "mean": {
+        "image_auroc": 0.39927768860353124,
+        "threshold": 0.008230642415583134,
+        "recall_at_thr": 0.20224719101123595,
+        "fpr_at_thr": 0.42857142857142855,
+        "recall_at_zero_fp": 0.0,
+        "score_normal_mean": 0.009508781700528093,
+        "score_anomaly_mean": 0.007909679492370467
+      },
+      "pixel_auroc": 0.6040006315817319,
+      "holdout_recon_mse": 0.00651234807446599,
+      "latent_dim": 2,
+      "bottleneck_dim": 512,
+      "compression": 384.0,
+      "epochs": 100
+    },
+    "128": {
+      "max": {
+        "image_auroc": 0.4169341894060995,
+        "threshold": 0.1108216643333435,
+        "recall_at_thr": 0.07865168539325842,
+        "fpr_at_thr": 0.21428571428571427,
+        "recall_at_zero_fp": 0.02247191011235955,
+        "score_normal_mean": 0.08787640210773263,
+        "score_anomaly_mean": 0.08178136141949825
+      },
+      "mean": {
+        "image_auroc": 0.34751203852327445,
+        "threshold": 0.003838001750409603,
+        "recall_at_thr": 0.1797752808988764,
+        "fpr_at_thr": 0.39285714285714285,
+        "recall_at_zero_fp": 0.0,
+        "score_normal_mean": 0.0035133170146894243,
+        "score_anomaly_mean": 0.0031787404957949444
+      },
+      "pixel_auroc": 0.5354829368165926,
+      "holdout_recon_mse": 0.0028924813959747553,
+      "latent_dim": 128,
+      "bottleneck_dim": 32768,
+      "compression": 6.0,
+      "epochs": 100
+    },
+    "8": {
+      "max": {
+        "image_auroc": 0.5517656500802568,
+        "threshold": 0.16148141026496887,
+        "recall_at_thr": 0.25842696629213485,
+        "fpr_at_thr": 0.14285714285714285,
+        "recall_at_zero_fp": 0.0898876404494382,
+        "score_normal_mean": 0.12662935868969985,
+        "score_anomaly_mean": 0.13633777025375474
+      },
+      "mean": {
+        "image_auroc": 0.4113162118780096,
+        "threshold": 0.006982550490647554,
+        "recall_at_thr": 0.19101123595505617,
+        "fpr_at_thr": 0.42857142857142855,
+        "recall_at_zero_fp": 0.0,
+        "score_normal_mean": 0.006759863928891718,
+        "score_anomaly_mean": 0.006144241408936763
+      },
+      "pixel_auroc": 0.5846364756944897,
+      "holdout_recon_mse": 0.005491602700203657,
+      "latent_dim": 8,
+      "bottleneck_dim": 2048,
+      "compression": 96.0,
+      "epochs": 100
+    }
+  }
+}
